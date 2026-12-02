@@ -48,29 +48,6 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<!-- ================== PROFESSIONAL EXPERIENCE ==================== -->
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=1&pause=100000&color=7A18F5&center=true&vCenter=true&width=500&lines=PROFESSIONAL+EXPERIENCE&repeat=false" alt="Professional Experience" />
-</div>
-
-<br>
-
-### Software Development Engineer
-**Triostack Technologies Pvt. Ltd.** &nbsp;|&nbsp; Greater Noida, U.P. &nbsp;|&nbsp; *Aug 2025 – Present*
-
-- Developed scalable full-stack web applications, building responsive user interfaces, RESTful APIs, and server-side business logic with secure authentication, role-based access control, payment gateway integration, and multi-tenant data isolation across relational and MySQL databases.
-- Improved application performance and scalability through database query optimization, indexing, caching, and load testing.
-
-### Software Development Intern
-**Triostack Technologies Pvt. Ltd.** &nbsp;|&nbsp; *Jun 2025 – Aug 2025*
-
-- Worked on full-stack web application development.
-- Developed features using PHP, JavaScript, React and Node.js.
-- Worked with databases and REST-based application workflows.
-- Assisted in developing and improving production applications.
-
-<img src="./assets/divider.svg" width="100%" alt="" />
 
 <!-- ====================== FEATURED PROJECTS ====================== -->
 

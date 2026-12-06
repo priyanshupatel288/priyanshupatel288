@@ -103,7 +103,7 @@ Multi-tenant SaaS ERP built for a client that helps schools and colleges run the
 
 <br>
 
-### <img src="./assets/icons/crm.svg" height="30" align="center" /> &nbsp;Trio CRM
+### <img src="./assets/icons/crm.svg" height="30" align="center" /> &nbsp;CRM
 
 <table>
 <tr>
